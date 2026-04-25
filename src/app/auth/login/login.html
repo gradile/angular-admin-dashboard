@@ -1,0 +1,8 @@
+<div class="page center">
+  <form class="card" [formGroup]="form" (ngSubmit)="submit()">
+    <h1>Admin Login</h1>
+    <input placeholder="Email" formControlName="email">
+    <input type="password" placeholder="Password" formControlName="password">
+    <button type="submit">Sign In</button>
+  </form>
+</div>
